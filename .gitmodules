@@ -1,11 +1,3 @@
-[submodule "Laboratorios/Diseno-Conceptual-General-MBDA"]
-	path = Laboratorios/Diseno-Conceptual-General-MBDA
-	url = https://github.com/JuanGuayazanC/Diseno-Conceptual-General-MBDA.git
-	branch = main
-[submodule "Laboratorios/Diseno-Conceptual-Extendido-MBDA"]
-	path = Laboratorios/Diseno-Conceptual-Extendido-MBDA
-	url = https://github.com/JuanGuayazanC/Diseno-Conceptual-Extendido-MBDA.git
-	branch = main
 [submodule "Laboratorios/Diseno-Logico-Declarativo-MBDA"]
 	path = Laboratorios/Diseno-Logico-Declarativo-MBDA
 	url = https://github.com/JuanGuayazanC/Diseno-Logico-Declarativo-MBDA.git
