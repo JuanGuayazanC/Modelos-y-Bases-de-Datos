@@ -50,3 +50,6 @@
 	path = Proyecto/SICEI-MBDA
 	url = https://github.com/JuanGuayazanC/SICEI-MBDA.git
 	branch = main
+[submodule "Parciales/ECI-Airlines-MBDA"]
+	path = Parciales/ECI-Airlines-MBDA
+	url = https://github.com/JuanGuayazanC/ECI-Airlines-MBDA.git
