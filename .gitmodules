@@ -47,6 +47,6 @@
 	url = https://github.com/JuanGuayazanC/XML-Basico-MBDA.git
 	branch = main
 [submodule "Proyecto"]
-	path = Proyecto
+	path = Proyecto/SICEI-MBDA
 	url = https://github.com/JuanGuayazanC/SICEI-MBDA.git
 	branch = main
