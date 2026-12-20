@@ -10,7 +10,7 @@ Cada submódulo es un repositorio independiente con su propio historial de commi
 Decanatura de Ingeniería de Sistemas (ISIS) → Centro de Estudios de Ingeniería de Software  
 Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 
-**Profesor:** MARÍA IRMA DÍAZ ROZO  
+**Profesores:** LAURA CATALINA HERRERA CORREA y MARÍA IRMA DÍAZ ROZO  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
 ## Estructura del proyecto
