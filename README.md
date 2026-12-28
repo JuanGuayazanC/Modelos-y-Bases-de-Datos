@@ -32,8 +32,12 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┃ ┣ 🔗 Diseno-Fisico-MBDA                       # Laboratorio 05: diseño físico, paquetes, transacciones y seguridad
  ┃ ┗ 🔗 XML-y-SQL-MBDA                           # Laboratorio 06: consultas XPath sobre un catálogo de países
  ┣ 📂 Autoestudios/                            # Autoestudios del curso
+ ┃ ┣ 🔗 SQL-Basico-Consultas-MBDA                 # Autoestudio 01: consultas SQL
+ ┃ ┣ 🔗 SQL-Basico-Juntas-MBDA                    # Autoestudio 02: juntas y conjuntos
  ┃ ┣ 🔗 SQL-Developer-MBDA                       # Autoestudio 03: primer acercamiento a SQL Developer y Oracle
- ┃ ┗ 🔗 PLSQL-Basico-Declarativo-MBDA            # Autoestudio 04: restricciones declarativas y disparadores en PL/SQL
+ ┃ ┣ 🔗 PLSQL-Basico-Declarativo-MBDA             # Autoestudio 04: restricciones declarativas y disparadores en PL/SQL
+ ┃ ┣ 🔗 PLSQL-Basico-Paquetes-MBDA                # Autoestudio 05: paquetes PL/SQL
+ ┃ ┗ 🔗 XML-Basico-MBDA                          # Autoestudio 06: XML básico
  ┣ 📂 Parciales/                               # Parciales
  ┃ ┗ 🔗 ECI-Airlines-MBDA                        # Parcial del segundo tercio: modelo relacional de ECI Airlines
  ┣ 📂 Proyecto/                                # Proyecto del curso
