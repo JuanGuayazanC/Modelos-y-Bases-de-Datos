@@ -13,6 +13,13 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
 **Profesores:** LAURA CATALINA HERRERA CORREA y MARÍA IRMA DÍAZ ROZO  
 **Mantenido por:** [JUAN SEBASTIÁN GUAYAZÁN CLAVIJO](https://github.com/JuanGuayazanC)
 
+## Información académica
+
+**Unidad académica:** Decanatura de Ingeniería de Sistemas (ISIS)  
+**Centro de estudios:** Ingeniería de Software  
+**Programa:** Ingeniería de Sistemas  
+**Universidad:** Escuela Colombiana de Ingeniería Julio Garavito  
+
 ## Estructura del proyecto
 
 ```
